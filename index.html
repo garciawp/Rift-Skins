@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rift Skins - Loja de Skins</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Rift Skins</h1>
+        <p>Encontre uma nova skin para seu campeão</p>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#produtos">Skins</a>
+            <a href="#sobre">Sobre a loja</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="inicio" class="introducao">
+            <h2>Bem-vindo à Rift Skins!</h2>
+            <p>Confira algumas skins populares da nossa Ilha das Lendas</p>
+            <a class="botao-link" href="#produtos">Ver skins</a>
+        </section>
+
+        <section id="produtos">
+            <h2 class="titulo-secao">Skins disponíveis</h2>
+            <div class="produtos">
+                <article class="produto">
+                    <img
+                        src="https://skins.nerfplz.com/art/99007_splash.jpg"
+                        onerror="this.onerror=null; this.src='https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Lux_7.jpg';"
+                        alt="Arte da skin Elementalista da Lux" loading="lazy">
+                    <div class="produto-conteudo">
+                        <h3>Lux Elementalista</h3>
+                        <p class="campeao">Campeã: Lux</p>
+                        <p>Uma skin mágica com diferentes elementos.</p>
+                        <p class="preco">R$ 45,90</p>
+                        <p class="estoque" id="estoque-lux">Estoque: 10 unidades</p>
+                        <button class="botao detalhes" onclick="alternarDetalhes('detalhes-lux', this)">Ver detalhes</button>
+                        <div class="detalhes-produto oculto" id="detalhes-lux">
+                            <p><strong>Categoria:</strong> Ultimate</p>
+                            <p><strong>Descrição:</strong> efeitos mágicos e várias formas.</p>
+                        </div>
+                        <button class="botao comprar" onclick="clicouNoBotao1()">Comprar skin</button>
+                    </div>
+                </article>
+
+                <article class="produto">
+                    <img
+                        src="https://skins.nerfplz.com/art/103015_splash.jpg"
+                        onerror="this.onerror=null; this.src='https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Ahri_8.jpg';"
+                        alt="Arte da skin K/DA da Ahri" loading="lazy">
+                    <div class="produto-conteudo">
+                        <h3>Ahri K/DA</h3>
+                        <p class="campeao">Campeã: Ahri</p>
+                        <p>Um visual inspirado no mundo da música pop.</p>
+                        <p class="preco">R$ 32,90</p>
+                        <p class="estoque" id="estoque-ahri">Estoque: 10 unidades</p>
+                        <button class="botao detalhes" onclick="alternarDetalhes('detalhes-ahri', this)">Ver detalhes</button>
+                        <div class="detalhes-produto oculto" id="detalhes-ahri">
+                            <p><strong>Categoria:</strong> Épica</p>
+                            <p><strong>Descrição:</strong> visual de palco com cores fortes.</p>
+                        </div>
+                        <button class="botao comprar" onclick="clicouNoBotao2()">Comprar skin</button>
+                    </div>
+                </article>
+
+                <article class="produto">
+                    <img
+                        src="https://skins.nerfplz.com/art/157009_splash.jpg"
+                        onerror="this.onerror=null; this.src='https://www.pixiewall.com/content/wallpapers/full/5/pixiewall-hj0ytf.jpg';"
+                        alt="Arte da skin Emissário da Noite do Yasuo" loading="lazy">
+                    <div class="produto-conteudo">
+                        <h3>Yasuo Emissário</h3>
+                        <p class="campeao">Campeão: Yasuo</p>
+                        <p>Um visual sombrio para entrar na partida.</p>
+                        <p class="preco">R$ 39,90</p>
+                        <p class="estoque" id="estoque-yasuo">Estoque: 10 unidades</p>
+                        <button class="botao detalhes" onclick="alternarDetalhes('detalhes-yasuo', this)">Ver detalhes</button>
+                        <div class="detalhes-produto oculto" id="detalhes-yasuo">
+                            <p><strong>Categoria:</strong> Lendária</p>
+                            <p><strong>Descrição:</strong> aparência temática e efeitos especiais.</p>
+                        </div>
+                        <button class="botao comprar" onclick="clicouNoBotao3()">Comprar skin</button>
+                    </div>
+                </article>
+
+                <article class="produto">
+                    <img
+                        src="https://skins.nerfplz.com/art/222004_splash.jpg"
+                        onerror="this.onerror=null; this.src='https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Jinx_4.jpg';"
+                        alt="Arte da skin Guardiã Estelar da Jinx" loading="lazy">
+                    <div class="produto-conteudo">
+                        <h3>Jinx Guardiã Estelar</h3>
+                        <p class="campeao">Campeã: Jinx</p>
+                        <p>Uma skin colorida inspirada nas estrelas.</p>
+                        <p class="preco">R$ 29,90</p>
+                        <p class="estoque" id="estoque-jinx">Estoque: 10 unidades</p>
+                        <button class="botao detalhes" onclick="alternarDetalhes('detalhes-jinx', this)">Ver detalhes</button>
+                        <div class="detalhes-produto oculto" id="detalhes-jinx">
+                            <p><strong>Categoria:</strong> Lendária</p>
+                            <p><strong>Descrição:</strong> cores vibrantes e tema espacial.</p>
+                        </div>
+                        <button class="botao comprar" onclick="clicouNoBotao4()">Comprar skin</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre">
+            <h2>Sobre a loja</h2>
+            <p>Atividade final de Desenvolvimento Web Orientado a Objetos</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Rift Skins | Gabriel Garcia</p>
+    </footer>
+</body>
+</html>

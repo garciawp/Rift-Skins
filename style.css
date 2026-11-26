@@ -1,0 +1,250 @@
+/* Estilo simples da loja */
+:root {
+    --cor-fundo: #f7eeee;
+    --cor-texto: #302326;
+    --cor-branco: white;
+    --cor-secundaria: #811c29;
+    --cor-gradiente: #bd303d;
+    --cor-borda: #ead0d3;
+    --cor-primaria: #b92334;
+    --cor-titulo: #982332;
+    --cor-primaria-hover: #8b1927;
+    --cor-borda-produto: #e8d1d4;
+    --cor-sombra: rgba(100, 25, 35, 0.12);
+    --cor-fundo-imagem: #eadfe0;
+    --cor-titulo-produto: #87202d;
+    --cor-campeao: #76565a;
+    --cor-preco: #a91f30;
+    --cor-estoque: #625457;
+    --cor-botao-detalhes: #6d4147;
+    --cor-fundo-detalhes: #fbf0f1;
+    --cor-borda-detalhes: #c44351;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+header {
+    padding: 24px 16px;
+    text-align: center;
+    color: var(--cor-branco);
+    background: linear-gradient(to right, var(--cor-secundaria), var(--cor-gradiente));
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 6px 0 16px;
+}
+
+nav a {
+    display: inline-block;
+    margin: 0 9px;
+    color: var(--cor-branco);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    width: 90%;
+    max-width: 1120px;
+    margin: 26px auto;
+}
+
+.introducao {
+    padding: 26px 18px;
+    margin-bottom: 32px;
+    text-align: center;
+    background: var(--cor-branco);
+    border: 1px solid var(--cor-borda);
+    border-top: 4px solid var(--cor-primaria);
+    border-radius: 9px;
+}
+
+.introducao h2,
+.titulo-secao,
+.sobre h2 {
+    color: var(--cor-titulo);
+}
+
+.introducao h2 {
+    margin-top: 0;
+}
+
+.botao-link {
+    display: inline-block;
+    padding: 9px 17px;
+    border-radius: 5px;
+    background: var(--cor-primaria);
+    color: var(--cor-branco);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao-link:hover {
+    background: var(--cor-primaria-hover);
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.produtos {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.produto {
+    width: 250px;
+    overflow: hidden;
+    background: var(--cor-branco);
+    border: 1px solid var(--cor-borda-produto);
+    border-radius: 9px;
+    box-shadow: 0 3px 9px var(--cor-sombra);
+}
+
+.produto img {
+    display: block;
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    background: var(--cor-fundo-imagem);
+}
+
+.produto-conteudo {
+    padding: 14px;
+}
+
+.produto h3 {
+    margin: 0 0 6px;
+    color: var(--cor-titulo-produto);
+    font-size: 18px;
+}
+
+.produto p {
+    margin: 7px 0;
+    font-size: 14px;
+}
+
+.campeao {
+    color: var(--cor-campeao);
+    font-weight: bold;
+}
+
+.produto .preco {
+    color: var(--cor-preco);
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.produto .estoque {
+    color: var(--cor-estoque);
+    font-size: 13px;
+}
+
+.botao {
+    width: 100%;
+    padding: 9px 10px;
+    margin-top: 7px;
+    border: 0;
+    border-radius: 5px;
+    color: var(--cor-branco);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.botao:hover {
+    filter: brightness(0.9);
+}
+
+.detalhes {
+    background: var(--cor-botao-detalhes);
+}
+
+.comprar {
+    background: var(--cor-primaria);
+}
+
+.detalhes-produto {
+    padding: 8px 10px;
+    margin-top: 8px;
+    background: var(--cor-fundo-detalhes);
+    border-left: 3px solid var(--cor-borda-detalhes);
+    border-radius: 4px;
+}
+
+.detalhes-produto p {
+    font-size: 13px;
+}
+
+.oculto {
+    display: none;
+}
+
+.sobre {
+    margin: 34px 0;
+    padding: 22px;
+    background: var(--cor-branco);
+    border: 1px solid var(--cor-borda);
+    border-radius: 9px;
+}
+
+.sobre h2 {
+    margin-top: 0;
+}
+
+footer {
+    padding: 14px;
+    text-align: center;
+    color: var(--cor-branco);
+    background: var(--cor-secundaria);
+    font-size: 13px;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        margin: 0 5px;
+        font-size: 14px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .produto {
+        width: 100%;
+        max-width: 360px;
+    }
+}
